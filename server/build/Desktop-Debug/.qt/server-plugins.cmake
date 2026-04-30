@@ -1,0 +1,1 @@
+set(__QT_DEPLOY_PLUGINS /nix/store/0nj1gjjipdyrgnm5c3nldpn4lf763h5a-qt-full-6.9.1/lib/qt-6/plugins/networkinformation/libqglib.so;/nix/store/0nj1gjjipdyrgnm5c3nldpn4lf763h5a-qt-full-6.9.1/lib/qt-6/plugins/networkinformation/libqnetworkmanager.so;/nix/store/0nj1gjjipdyrgnm5c3nldpn4lf763h5a-qt-full-6.9.1/lib/qt-6/plugins/tls/libqopensslbackend.so)

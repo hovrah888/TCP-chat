@@ -1,0 +1,9 @@
+/home/snou/Документы/C++/all_projects/qt_projects/hovrah_chat/client/build/Desktop-Debug/CMakeFiles/client.dir
+/home/snou/Документы/C++/all_projects/qt_projects/hovrah_chat/client/build/Desktop-Debug/CMakeFiles/edit_cache.dir
+/home/snou/Документы/C++/all_projects/qt_projects/hovrah_chat/client/build/Desktop-Debug/CMakeFiles/rebuild_cache.dir
+/home/snou/Документы/C++/all_projects/qt_projects/hovrah_chat/client/build/Desktop-Debug/CMakeFiles/list_install_components.dir
+/home/snou/Документы/C++/all_projects/qt_projects/hovrah_chat/client/build/Desktop-Debug/CMakeFiles/install.dir
+/home/snou/Документы/C++/all_projects/qt_projects/hovrah_chat/client/build/Desktop-Debug/CMakeFiles/install/local.dir
+/home/snou/Документы/C++/all_projects/qt_projects/hovrah_chat/client/build/Desktop-Debug/CMakeFiles/install/strip.dir
+/home/snou/Документы/C++/all_projects/qt_projects/hovrah_chat/client/build/Desktop-Debug/CMakeFiles/client_autogen_timestamp_deps.dir
+/home/snou/Документы/C++/all_projects/qt_projects/hovrah_chat/client/build/Desktop-Debug/CMakeFiles/client_autogen.dir
